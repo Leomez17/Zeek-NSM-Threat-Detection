@@ -1,4 +1,4 @@
-# 🛡️ Zeek Network Security Monitor — Threat Detection Lab
+Zeek Network Security Monitor — Threat Detection Lab
 
 [![Zeek](https://img.shields.io/badge/Zeek-9.0.0--dev.453-0E7C7B?style=flat-square&logo=zeek&logoColor=white)](https://zeek.org)
 [![Platform](https://img.shields.io/badge/Platform-Kali%20Linux-557C94?style=flat-square&logo=kali-linux&logoColor=white)](https://kali.org)
@@ -10,7 +10,7 @@
 
 ---
 
-## 📋 Table of Contents
+##  Table of Contents
 
 - [Overview](#-overview)
 - [Lab Architecture](#-lab-architecture)
@@ -29,7 +29,7 @@
 
 ---
 
-## 🔍 Overview
+##  Overview
 
 This lab demonstrates the deployment of **Zeek (formerly Bro)** — the industry-standard open-source Network Security Monitor — from source compilation on Kali Linux through to real-time threat detection using the **Intel Framework**.
 
@@ -44,7 +44,7 @@ This lab directly supports competencies required for **NHS Band 7 Cyber Security
 
 ---
 
-## 🏗️ Lab Architecture
+## Lab Architecture
 
 ```
 ┌─────────────────────────────────────────────────┐
@@ -73,7 +73,7 @@ This lab directly supports competencies required for **NHS Band 7 Cyber Security
 
 ---
 
-## 🛠️ Tools & Technologies
+## Tools & Technologies
 
 | Tool | Version | Purpose |
 |------|---------|---------|
@@ -87,7 +87,7 @@ This lab directly supports competencies required for **NHS Band 7 Cyber Security
 
 ---
 
-## 🔬 Lab Walkthrough
+## Lab Walkthrough
 
 ### Phase 1 — Dependency Installation
 
@@ -148,7 +148,7 @@ zeek --version
 # zeek version 9.0.0-dev.453
 ```
 
-> 💡 **Tip:** Take a VirtualBox snapshot immediately after install to avoid recompiling.
+>  **Tip:** Take a VirtualBox snapshot immediately after install to avoid recompiling.
 
 ---
 
@@ -257,7 +257,7 @@ cat intel.log
 
 ---
 
-## 📊 Key Findings
+##  Key Findings
 
 ```
 intel.log — Confirmed Detections
@@ -276,7 +276,7 @@ Total detections:   3 connections flagged
 
 ---
 
-## 🎯 MITRE ATT&CK Mapping
+##  MITRE ATT&CK Mapping
 
 | Technique ID | Name | Tactic | Detection Method |
 |-------------|------|--------|-----------------|
@@ -287,7 +287,7 @@ Total detections:   3 connections flagged
 
 ---
 
-## 📂 Log Analysis
+## Log Analysis
 
 ### http.log — Key Fields
 
@@ -325,7 +325,7 @@ Intel::FILE_HASH  MD5/SHA1/SHA256 hashes
 
 ---
 
-## ⚠️ Challenges & Resolutions
+## Challenges & Resolutions
 
 | Challenge | Root Cause | Resolution |
 |-----------|-----------|------------|
@@ -338,7 +338,7 @@ Intel::FILE_HASH  MD5/SHA1/SHA256 hashes
 
 ---
 
-## 💼 Skills Demonstrated
+## Skills Demonstrated
 
 | Competency | Evidence |
 |-----------|---------|
@@ -353,7 +353,7 @@ Intel::FILE_HASH  MD5/SHA1/SHA256 hashes
 
 ---
 
-## 🔮 Production Extension (Next Steps)
+##  Production Extension (Next Steps)
 
 ```
 Zeek → Filebeat → Elasticsearch → Kibana
@@ -372,7 +372,7 @@ Zeek → Filebeat → Elasticsearch → Kibana
 
 ---
 
-## 👤 Author
+##  Author
 
 **Leonard Abanobi**
 Cyber Security Consultant & SOC Analyst | Amdari
