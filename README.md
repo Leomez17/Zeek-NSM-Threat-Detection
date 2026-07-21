@@ -44,6 +44,12 @@ This lab directly supports competencies required for **NHS Band 7 Cyber Security
 
 ---
 
+## Why This Matters
+
+This lab simulates a real-world SOC detection workflow end-to-end: standing up an open-source NSM tool from source, generating and parsing 14 structured log types, and operationalising threat intel to catch malicious activity in near real time. It demonstrates the same core skill a Tier 1/2 SOC analyst uses daily — turning raw network traffic into an actionable, ATT&CK-mapped alert — and directly reflects the detection engineering competencies required for NHS Band 7 and equivalent SOC Analyst roles.
+
+---
+
 ## Lab Architecture
 
 ```
@@ -369,6 +375,12 @@ Zeek → Filebeat → Elasticsearch → Kibana
 - **MISP / OpenCTI integration** — automated IOC feed updates to Intel Framework
 - **Zeek cluster deployment** — Manager + Worker architecture for high-throughput segments
 - **SOAR integration** — automated response playbooks triggered from `intel.log` alerts
+
+---
+
+## Reproduce This Lab
+
+To reproduce: follow Phases 1–4 above in a two-VM VirtualBox lab (Kali Linux sensor + any second VM as traffic source).
 
 ---
 
